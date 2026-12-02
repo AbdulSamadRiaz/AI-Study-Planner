@@ -1,0 +1,184 @@
+{
+  "course_name": "Data Structures",
+  "mastery_threshold": 0.8,
+  "pass_threshold": 0.6,
+  "topics": [
+    {
+      "id": "DS1",
+      "name": "Arrays, Linked Lists & Big-O",
+      "difficulty": 0.35,
+      "quiz_history": [],
+      "days_since_review": 0,
+      "questions": [
+        {
+          "q": "What is the time complexity of accessing an element by index in an array?",
+          "options": ["O(1)", "O(log n)", "O(n)", "O(n log n)"],
+          "answer": "O(1)"
+        },
+        {
+          "q": "What is the time complexity of inserting at the head of a singly linked list when you have the head pointer?",
+          "options": ["O(1)", "O(log n)", "O(n)", "O(n^2)"],
+          "answer": "O(1)"
+        },
+        {
+          "q": "Which operation is generally faster in a contiguous array than in a singly linked list?",
+          "options": ["Random access by index", "Inserting at front", "Dynamic growth without shifting", "Deleting after a given node pointer"],
+          "answer": "Random access by index"
+        },
+        {
+          "q": "What is the Big-O time complexity of linear search in an unsorted list of n elements in the worst case?",
+          "options": ["O(1)", "O(log n)", "O(n)", "O(n^2)"],
+          "answer": "O(n)"
+        },
+        {
+          "q": "Why do doubly linked lists use more memory per node than singly linked lists?",
+          "options": ["They store an extra pointer to the previous node", "They store elements in sorted order", "They allocate fixed contiguous blocks", "They do not need a tail pointer"],
+          "answer": "They store an extra pointer to the previous node"
+        }
+      ]
+    },
+    {
+      "id": "DS2",
+      "name": "Stacks, Queues & Recursion",
+      "difficulty": 0.45,
+      "quiz_history": [],
+      "days_since_review": 0,
+      "questions": [
+        {
+          "q": "Which ordering principle does a stack follow?",
+          "options": ["FIFO (First-In, First-Out)", "LIFO (Last-In, First-Out)", "Priority-based", "Round-robin"],
+          "answer": "LIFO (Last-In, First-Out)"
+        },
+        {
+          "q": "Which data structure is typically used to manage recursive function calls and return addresses?",
+          "options": ["Call stack", "Circular queue", "Hash table", "Min-heap"],
+          "answer": "Call stack"
+        },
+        {
+          "q": "Which ordering principle does a standard queue follow?",
+          "options": ["LIFO", "FIFO", "Sorted order", "Random order"],
+          "answer": "FIFO"
+        },
+        {
+          "q": "What happens if a recursive function lacks a base case?",
+          "options": ["It runs in O(1) time", "It causes a stack overflow / infinite recursion", "It converts into a queue", "It skips return values"],
+          "answer": "It causes a stack overflow / infinite recursion"
+        },
+        {
+          "q": "What is the main advantage of a circular queue over a simple linear array queue?",
+          "options": ["It avoids wasted space at the front after dequeuing", "It sorts elements automatically", "It supports O(1) binary search", "It removes the need for front/rear pointers"],
+          "answer": "It avoids wasted space at the front after dequeuing"
+        }
+      ]
+    },
+    {
+      "id": "DS3",
+      "name": "Hash Tables & Heaps / Priority Queues",
+      "difficulty": 0.6,
+      "quiz_history": [],
+      "days_since_review": 0,
+      "questions": [
+        {
+          "q": "What is the average-case time complexity for lookup in a well-distributed hash table?",
+          "options": ["O(1)", "O(log n)", "O(n)", "O(n log n)"],
+          "answer": "O(1)"
+        },
+        {
+          "q": "In a binary min-heap, where is the smallest element always located?",
+          "options": ["At a leaf node", "At the root node", "At the rightmost child", "Sorted in the last level"],
+          "answer": "At the root node"
+        },
+        {
+          "q": "Which method resolves hash collisions by storing a list/chain of entries at each bucket?",
+          "options": ["Separate chaining", "Topological sort", "In-order traversal", "Heapify-down"],
+          "answer": "Separate chaining"
+        },
+        {
+          "q": "What is the time complexity of pushing or popping the highest-priority item in a binary heap?",
+          "options": ["O(1)", "O(log n)", "O(n)", "O(n^2)"],
+          "answer": "O(log n)"
+        },
+        {
+          "q": "Why is a heap preferred over an unsorted array when repeatedly extracting the minimum element?",
+          "options": ["Extract-min takes O(log n) instead of O(n)", "It uses zero extra memory", "It guarantees O(1) key search", "It avoids pointer references"],
+          "answer": "Extract-min takes O(log n) instead of O(n)"
+        }
+      ]
+    },
+    {
+      "id": "DS4",
+      "name": "Trees, BSTs & Traversals",
+      "difficulty": 0.65,
+      "quiz_history": [],
+      "days_since_review": 0,
+      "questions": [
+        {
+          "q": "In a Binary Search Tree (BST), where are keys smaller than the current node placed?",
+          "options": ["In the left subtree", "In the right subtree", "Only at the root", "In a separate queue"],
+          "answer": "In the left subtree"
+        },
+        {
+          "q": "Which traversal of a Binary Search Tree visits nodes in non-decreasing sorted order?",
+          "options": ["In-order (Left, Root, Right)", "Pre-order (Root, Left, Right)", "Post-order (Left, Right, Root)", "Reverse level-order"],
+          "answer": "In-order (Left, Root, Right)"
+        },
+        {
+          "q": "What is the height of a balanced binary tree with n nodes?",
+          "options": ["O(1)", "O(log n)", "O(n)", "O(n^2)"],
+          "answer": "O(log n)"
+        },
+        {
+          "q": "What can happen to search time in an unbalanced BST if keys are inserted in strictly ascending order?",
+          "options": ["It degrades to O(n) like a linked list", "It becomes O(1)", "It automatically balances itself", "It deletes duplicate keys"],
+          "answer": "It degrades to O(n) like a linked list"
+        },
+        {
+          "q": "Which traversal is typically used when deleting or freeing a tree from bottom to top?",
+          "options": ["Post-order traversal", "In-order traversal", "Pre-order traversal", "Breadth-first search"],
+          "answer": "Post-order traversal"
+        }
+      ]
+    },
+    {
+      "id": "DS5",
+      "name": "Graphs, BFS/DFS & Topological Sort",
+      "difficulty": 0.8,
+      "quiz_history": [],
+      "days_since_review": 0,
+      "questions": [
+        {
+          "q": "Which data structure does Breadth-First Search (BFS) use to explore nodes level by level?",
+          "options": ["Queue", "Stack", "Hash map", "Trie"],
+          "answer": "Queue"
+        },
+        {
+          "q": "Which data structure naturally drives Depth-First Search (DFS)?",
+          "options": ["Stack (or recursion)", "Priority queue", "Circular buffer", "Disjoint set"],
+          "answer": "Stack (or recursion)"
+        },
+        {
+          "q": "Topological sort is only possible on which type of graph?",
+          "options": ["Directed Acyclic Graph (DAG)", "Undirected cyclic graph", "Complete weighted graph", "Disconnected self-loop graph"],
+          "answer": "Directed Acyclic Graph (DAG)"
+        },
+        {
+          "q": "In Kahn's algorithm for topological sort, which nodes are ready to be processed first?",
+          "options": ["Nodes with in-degree 0", "Nodes with highest out-degree", "Nodes with odd IDs", "Leaf nodes only"],
+          "answer": "Nodes with in-degree 0"
+        },
+        {
+          "q": "What does it mean if Kahn's algorithm finishes with fewer nodes than the total number of vertices?",
+          "options": ["The graph contains a cycle", "All nodes have equal weight", "The graph is disconnected", "The queue size was too small"],
+          "answer": "The graph contains a cycle"
+        }
+      ]
+    }
+  ],
+  "prerequisites": [
+    ["DS1", "DS2"],
+    ["DS1", "DS3"],
+    ["DS2", "DS4"],
+    ["DS3", "DS5"],
+    ["DS4", "DS5"]
+  ]
+}
